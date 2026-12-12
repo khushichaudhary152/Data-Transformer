@@ -49,25 +49,6 @@ flowchart TD
 ## 📚 SQL Tasks Performed
 📊 SQL Tasks Performed
 
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[Database Creation]
-    B --> C[Table Creation]
-    C --> D[Insert Sample Data]
-    D --> E[SQL Joins]
-    E --> F[Subqueries]
-    F --> G[Date Functions]
-    G --> H[String Functions]
-    H --> I[Window Functions]
-    I --> J[CASE Expressions]
-    J --> K[Execute Queries]
-    K --> L[Verify Results]
-    L --> M([Project Completed])
-```
-
-
-
 1. SQL Joins
 
 * INNER JOIN
