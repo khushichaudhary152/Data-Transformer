@@ -146,9 +146,11 @@ EmployeeID	Name	Department	Salary
 
 Add your actual MySQL Workbench screenshots below.
 
-Database Creation
+## show tables
 
-![Database Creation](screenshots/database.png)
+<img width="1617" height="202" alt="data transfore table" src="https://github.com/user-attachments/assets/2ef00bb5-9c05-4d52-a920-39853f21769a" />
+
+
 
 Table Creation
 
