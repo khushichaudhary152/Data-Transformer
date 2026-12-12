@@ -154,10 +154,10 @@ EmployeeID	Name	Department	Salary
 
 <img width="1542" height="181" alt="customer table" src="https://github.com/user-attachments/assets/82896b37-4133-41c4-be05-54011b34ea14" />
 
+## orders
 
-SQL Queries and Outputs
+<img width="1625" height="217" alt="orders" src="https://github.com/user-attachments/assets/02b137fe-4e81-4a9d-a981-ed0dfe4d77e4" />
 
-![SQL Queries](screenshots/queries.png)
 
 ## 📁 Project Structure
 
