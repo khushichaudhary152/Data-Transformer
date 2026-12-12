@@ -142,19 +142,18 @@ EmployeeID	Name	Department	Salary
 1	Mark Johnson	Sales	50000
 2	Susan Lee	HR	55000
 
-📸 Project Screenshots
+## 📸 Project Screenshots
 
-Add your actual MySQL Workbench screenshots below.
 
 ## show tables
 
 <img width="1617" height="202" alt="data transfore table" src="https://github.com/user-attachments/assets/2ef00bb5-9c05-4d52-a920-39853f21769a" />
 
 
+## customer table
 
-Table Creation
+<img width="1542" height="181" alt="customer table" src="https://github.com/user-attachments/assets/82896b37-4133-41c4-be05-54011b34ea14" />
 
-![Table Creation](screenshots/tables.png)
 
 SQL Queries and Outputs
 
